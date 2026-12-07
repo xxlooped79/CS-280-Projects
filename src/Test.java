@@ -30,16 +30,16 @@ public class Test {
     private static boolean runTests(String[] args) {
         // Test sorting algorithms.
         /* Call additional main routines here as you create new sorting algorithms. */
-        new BubbleSort().main(args);
-        new InsertionSort().main(args);
-        new SelectionSort().main(args);
+        new BubbleSort<>().main(args);
+        new InsertionSort<>().main(args);
+        new SelectionSort<>().main(args);
         new QuickSort().main(args);
         new MergeSort().main(args);
-        new HeapSort().main(args);
-        new TreeSort().main(args);
-        new BucketSort().main(args);
+        new HeapSort<>().main(args);
+        new TreeSort<>().main(args);
+        new BucketSort<>().main(args);
         new RadixSort().main(args);
-        new ShellSort().main(args);
+        new ShellSort<>().main(args);
         // Test data structures.
         CircularLinkedList.main(args);
         KeyValuePair.main(args);
@@ -52,6 +52,7 @@ public class Test {
         TreeSet.main(args);
         VectorSet.main(args);
         HashSet.main(args);
+        HashMap.main(args);
         /* Call additional main routines as you create new data strutures. */
 
         return true;
